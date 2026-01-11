@@ -1,0 +1,50 @@
+[
+    {
+        "ma_sach": "S001",
+        "ten_sach": "Lập trình PHP cơ bản",
+        "tac_gia": "Nguyễn Văn Đức",
+        "nam_xuat_ban": 2020,
+        "the_loai": "Giáo trình",
+        "so_luong": 5
+    },
+    {
+        "ma_sach": "S002",
+        "ten_sach": "Kỹ năng giao tiếp hiệu quả",
+        "tac_gia": "Trần Thị Lan",
+        "nam_xuat_ban": 2021,
+        "the_loai": "Kỹ năng",
+        "so_luong": 3
+    },
+    {
+        "ma_sach": "S003",
+        "ten_sach": "Dế mèn phiêu lưu ký",
+        "tac_gia": "Tô Hoài",
+        "nam_xuat_ban": 2019,
+        "the_loai": "Văn học",
+        "so_luong": 8
+    },
+    {
+        "ma_sach": "S004",
+        "ten_sach": "Vật lý đại cương",
+        "tac_gia": "Lê Văn Minh",
+        "nam_xuat_ban": 2022,
+        "the_loai": "Khoa học",
+        "so_luong": 4
+    },
+    {
+        "ma_sach": "S005",
+        "ten_sach": "Từ điển Anh-Việt",
+        "tac_gia": "Nhà xuất bản Giáo dục",
+        "nam_xuat_ban": 2023,
+        "the_loai": "Khác",
+        "so_luong": 10
+    },
+    {
+        "ma_sach": "S008",
+        "ten_sach": "Doraemon",
+        "tac_gia": "Phạm Ngọc Khánh",
+        "nam_xuat_ban": 2025,
+        "the_loai": "Khác",
+        "so_luong": 10
+    }
+]

@@ -1,0 +1,23 @@
+{
+    "thong_tin_khach": {
+        "ho_ten": "Phạm Ngọc Khánh",
+        "email": "khanhn8607@gmail.com",
+        "so_dien_thoai": "0949207116"
+    },
+    "danh_sach_hang": [
+        {
+            "ten_hang": "cá",
+            "so_luong": 2,
+            "don_gia": 100000,
+            "thanh_tien": 200000
+        }
+    ],
+    "tam_tinh": 200000,
+    "giam_gia": 10,
+    "tien_giam_gia": 20000,
+    "vat": 10,
+    "tien_vat": 18000,
+    "tong_thanh_toan": 198000,
+    "phuong_thuc_thanh_toan": "Chuyển khoản",
+    "ngay_tao": "2026-01-09 05:27:49"
+}
